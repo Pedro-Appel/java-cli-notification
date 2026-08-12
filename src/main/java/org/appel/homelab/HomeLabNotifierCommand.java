@@ -13,7 +13,7 @@ import java.util.concurrent.Callable;
         version = "1.0.0",
         description = "Home Lab notification CLI."
 )
-class HomeLabNotifierCommand implements Callable<Integer> {
+public class HomeLabNotifierCommand implements Callable<Integer> {
 
     private final Notifier notifier;
 
